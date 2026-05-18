@@ -1,8 +1,5 @@
 def saudacao(nome):
-<<<<<<< HEAD
-   return f'Boa tarde , {nome}'
-=======
-   return f'Bom dia , {nome}'
->>>>>>> feature/saudacao
+  return f'Bom dia , {nome}'
+
 
 print(saudacao('Mundo'))
