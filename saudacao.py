@@ -1,8 +1,3 @@
-def saudacao(nome):
-  return f'Bom dia , {nome}'
+def despedida(nome):
+  return f"até mais , {nome}!"
 
-def soma (n1 , n2):
-   resutado = n1 + n2
-   return(resultado)
-
-print(saudacao('Mundo'))
